@@ -1,0 +1,39 @@
+{
+  "name": "@getmousify/mcp",
+  "version": "1.2.0",
+  "description": "Connect AI assistants (Claude, ChatGPT/Codex, Cursor, VS Code, WorkBuddy…) to Mousify for Windows: turn screen and game recordings into narrated videos.",
+  "mcpName": "com.getmousify/mousify",
+  "bin": {
+    "mousify-mcp": "bin/mousify-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "tools.json",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mousify",
+    "screen-recording",
+    "video-editing",
+    "windows",
+    "ai-video",
+    "narration"
+  ],
+  "homepage": "https://getmousify.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getmousify/mousify-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/getmousify/mousify-mcp/issues"
+  },
+  "author": "LumiMatrix Tech <support@lumimatrixtech.com>",
+  "license": "MIT"
+}

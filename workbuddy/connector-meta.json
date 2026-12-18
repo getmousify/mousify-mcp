@@ -1,0 +1,21 @@
+{
+  "type": "mcp",
+  "source": "getmousify",
+  "name": "mousify",
+  "version": "1.2.0",
+  "name_zh": "Mousify 录屏成片",
+  "name_en": "Mousify",
+  "description": "Turn Windows screen and game recordings into narrated videos: AI script, voice, captions and smart zoom, rendered on your PC. Needs Mousify for Windows installed.",
+  "description_zh": "把 Windows 上的录屏、游戏录像做成带解说的视频:写稿、配音、字幕、智能变焦都在本机完成。需要先安装 Mousify(Windows)。",
+  "description_en": "Turn Windows screen and game recordings into narrated videos: AI script, voice, captions and smart zoom, rendered on your PC. Needs Mousify for Windows installed.",
+  "examples_zh": [
+    "把我最新那段录屏做成 60 秒、带解说的教程",
+    "这段魔兽录像里发生了什么?你来写解说,然后出片",
+    "把你接下来做的事录下来,做完剪成一条演示短片"
+  ],
+  "examples_en": [
+    "Turn my latest recording into a 60-second tutorial with narration",
+    "What happened in this World of Warcraft recording? Write the narration and render it",
+    "Record what you are about to build, then make a short demo video of it"
+  ]
+}

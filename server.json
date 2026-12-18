@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getmousify/mousify",
+  "title": "Mousify",
+  "description": "Turn Windows screen and game recordings into narrated videos: AI script, voice and captions.",
+  "websiteUrl": "https://getmousify.com/mcp",
+  "repository": {
+    "url": "https://github.com/getmousify/mousify-mcp",
+    "source": "github"
+  },
+  "version": "1.2.0",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/getmousify/mousify-mcp/main/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@getmousify/mcp",
+      "version": "1.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MOUSIFY_EXE",
+          "description": "Full path to mousify.exe, only if Mousify is installed somewhere the launcher cannot find.",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

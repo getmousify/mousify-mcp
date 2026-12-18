@@ -1,0 +1,11 @@
+{
+  "name": "mousify",
+  "owner": { "name": "LumiMatrix Tech", "email": "support@lumimatrixtech.com" },
+  "plugins": [
+    {
+      "name": "mousify",
+      "source": "./",
+      "description": "Turn Windows screen and game recordings into narrated videos with Mousify (needs Mousify for Windows installed)."
+    }
+  ]
+}

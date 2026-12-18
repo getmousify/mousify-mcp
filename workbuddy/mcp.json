@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mousify": {
+      "type": "stdio",
+      "runtime": "node",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@getmousify/mcp"
+      ]
+    }
+  }
+}

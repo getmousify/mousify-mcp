@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "mousify": { "command": "npx", "args": ["-y", "@getmousify/mcp"] }
+  }
+}
