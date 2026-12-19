@@ -12,6 +12,12 @@ video is for, then let it work.
 
 ## Steps
 
+**Mousify not installed yet?** If the tool list has `install_mousify` (and little else), Mousify is missing on this
+computer. Ask the user whether it may be installed, then call `install_mousify({ consent: true })` and call it again
+every 20–30 s until it reports the full tool list; it downloads the signed official installer, installs it for this
+user, opens Mousify and turns on its MCP server. On a fresh install there are no recordings: `record_start`, do the
+task on screen, `record_stop`, then use that recording.
+
 1. **Give it the context** — always, right before `create_video`, even if the Stop hook already sent one:
    `attach_context({ source:"claude-code", task, files:[...], commands:[...], summary })`
    **The one exception: the recording is not of your work** (the user's own gameplay, a screen recording they made

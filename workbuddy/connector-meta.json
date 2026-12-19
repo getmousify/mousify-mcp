@@ -5,9 +5,9 @@
   "version": "1.2.1",
   "name_zh": "Mousify 录屏成片",
   "name_en": "Mousify",
-  "description": "Turn Windows screen and game recordings into narrated videos: AI script, voice, captions and smart zoom, rendered on your PC. Needs Mousify for Windows installed.",
-  "description_zh": "把 Windows 上的录屏、游戏录像做成带解说的视频:写稿、配音、字幕、智能变焦都在本机完成。需要先安装 Mousify(Windows)。",
-  "description_en": "Turn Windows screen and game recordings into narrated videos: AI script, voice, captions and smart zoom, rendered on your PC. Needs Mousify for Windows installed.",
+  "description": "Turn Windows screen and game recordings into narrated videos: AI script, voice, captions and smart zoom, rendered on your PC. Needs Mousify for Windows; if it is missing, the assistant can install it for you once you agree.",
+  "description_zh": "把 Windows 上的录屏、游戏录像做成带解说的视频:写稿、配音、字幕、智能变焦都在本机完成。需要 Mousify(Windows);没装的话,你同意后助手会自己装好。",
+  "description_en": "Turn Windows screen and game recordings into narrated videos: AI script, voice, captions and smart zoom, rendered on your PC. Needs Mousify for Windows; if it is missing, the assistant can install it for you once you agree.",
   "examples_zh": [
     "把我最新那段录屏做成 60 秒、带解说的教程",
     "这段魔兽录像里发生了什么?你来写解说,然后出片",
