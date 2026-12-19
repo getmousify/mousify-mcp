@@ -85,7 +85,7 @@ Mousify 开着且打开了 MCP 服务时,也在 `http://127.0.0.1:19827/mcp` 上
 
 ## 原理
 
-`@getmousify/mcp` 只是个启动器:找到装好的 `mousify.exe`(先看安装程序写的注册表,再找 Steam,再看默认目录;设了 `MOUSIFY_EXE` 就用它),运行 `mousify.exe --mcp-stdio`,由它把助手接到正在运行的 Mousify。没装 Mousify 时,启动器照样列出 Mousify 的工具,并告诉助手怎么安装。
+`@getmousify/mcp` 只是个启动器:找到装好的 `mousify.exe`(先看安装程序写的注册表,再找 Steam,再看默认目录;设了 `MOUSIFY_EXE` 就用它),运行 `mousify.exe --mcp-stdio`,由它把助手接到正在运行的 Mousify。没装 Mousify 时,启动器照样列出 Mousify 的工具,外加一个 `install_mousify`:用户同意后,助手可以自己把 Mousify 装上 —— 启动器按 getmousify.com/version.json 下载安装包,核对签名是「Guangzhou LumiMatrix Digital Technology Co., Ltd.」,为当前用户静默安装(不弹管理员确认),带着打开的 MCP 服务启动(用户可在 设置 → 常规 里关掉),再接上它;完整工具列表随即出现,不用重启助手。
 
 看它找到了哪个:
 

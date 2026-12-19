@@ -2,7 +2,7 @@
   "type": "mcp",
   "source": "getmousify",
   "name": "mousify",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "name_zh": "Mousify 录屏成片",
   "name_en": "Mousify",
   "description": "Turn Windows screen and game recordings into narrated videos: AI script, voice, captions and smart zoom, rendered on your PC. Needs Mousify for Windows installed.",

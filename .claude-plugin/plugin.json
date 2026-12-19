@@ -1,6 +1,6 @@
 {
   "name": "mousify",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Turn Windows screen and game recordings into narrated videos with Mousify: AI script, voice, captions and smart zoom, rendered on your PC.",
   "author": { "name": "LumiMatrix Tech", "email": "support@lumimatrixtech.com", "url": "https://getmousify.com" },
   "homepage": "https://getmousify.com/mcp",

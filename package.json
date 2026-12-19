@@ -1,6 +1,6 @@
 {
   "name": "@getmousify/mcp",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Connect AI assistants (Claude, ChatGPT/Codex, Cursor, VS Code, WorkBuddy…) to Mousify for Windows: turn screen and game recordings into narrated videos.",
   "mcpName": "com.getmousify/mousify",
   "bin": {

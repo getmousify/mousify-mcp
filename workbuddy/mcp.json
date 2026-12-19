@@ -2,11 +2,14 @@
   "mcpServers": {
     "mousify": {
       "type": "stdio",
-      "runtime": "node",
+      "runtime": {
+        "type": "node",
+        "version": ">=18.0.0"
+      },
       "command": "npx",
       "args": [
         "-y",
-        "@getmousify/mcp"
+        "@getmousify/mcp@1.2.1"
       ]
     }
   }

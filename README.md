@@ -87,7 +87,7 @@ If a client reports that it cannot start `npx`, use `"command": "cmd", "args": [
 
 ## How it works
 
-`@getmousify/mcp` is a small launcher. It finds the installed `mousify.exe` (installer registry keys, then Steam, then the default folders; or `MOUSIFY_EXE` if you set it) and runs `mousify.exe --mcp-stdio`, which connects the assistant to the running app. If Mousify is not installed, the launcher still answers with the list of Mousify tools and tells the assistant how to install it.
+`@getmousify/mcp` is a small launcher. It finds the installed `mousify.exe` (installer registry keys, then Steam, then the default folders; or `MOUSIFY_EXE` if you set it) and runs `mousify.exe --mcp-stdio`, which connects the assistant to the running app. If Mousify is not installed, the launcher still answers with the list of Mousify tools plus one more, `install_mousify`: after the user agrees, the assistant can install Mousify itself — the launcher downloads the installer listed at getmousify.com/version.json, checks that it is signed by Guangzhou LumiMatrix Digital Technology Co., Ltd., installs it for the current user (no admin prompt), starts it with its MCP server on (the user can turn it off in Settings → General) and connects, so the full tool list appears without restarting the assistant.
 
 Check what it finds:
 
