@@ -16,7 +16,7 @@ Mousify 录下的不只是画面:还有点击、窗口、打字,以及(支持的
 
 ## 需要
 
-- Windows 10 / 11,**装好 Mousify**:[mousify.cn](https://mousify.cn/?s=github)、[getmousify.com](https://getmousify.com/?s=github) 或 [Steam](https://store.steampowered.com/app/4571020/)。免费版功能全开(成片带水印)。
+- Windows 10 / 11,**装好 Mousify**:[mousify.cn](https://mousify.cn/?s=github)、[getmousify.com](https://getmousify.com/?s=github) 或 [Steam](https://store.steampowered.com/app/4571020/)。免费版(官网下载)可以给 5 条不同的录像做完整的 AI 成片(同一条重做不扣次数),成片带水印;Pro 不限条数、去水印,并解锁光标拖尾和点击音效、把自己做的光标应用到系统、放大镜、按键显示等。
 - Mousify 里打开 **设置 → 常规 → MCP 服务(让 AI 助手驱动编辑器)**。
 - 只有用下面 `npx` 写法时才需要 Node.js 18+;直接指向 mousify.exe 的写法什么都不用装。
 

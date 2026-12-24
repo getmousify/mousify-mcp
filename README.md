@@ -18,7 +18,7 @@ Mousify records more than pixels: clicks, windows, typed text and (for supported
 
 ## Requirements
 
-- Windows 10 or 11 with **Mousify installed** — [getmousify.com](https://getmousify.com/?s=github) or [Steam](https://store.steampowered.com/app/4571020/). The free version has every feature (videos carry a watermark).
+- Windows 10 or 11 with **Mousify installed** — [getmousify.com](https://getmousify.com/?s=github) or [Steam](https://store.steampowered.com/app/4571020/). The free version (from getmousify.com) makes full AI videos from 5 different recordings (redoing the same one doesn't count) and watermarks every video; Pro removes both limits and unlocks extras such as cursor trails and click sounds, applying cursors you create, the magnifier and the keystroke display.
 - In Mousify: **Settings → General → MCP Server (let AI agents drive the editor)** turned on.
 - Node.js 18+ only if you use the `npx` setup below. The direct setup needs nothing else.
 
